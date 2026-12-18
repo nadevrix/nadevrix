@@ -1,4 +1,4 @@
-# Rodrigo Ricaldez Martínez
+# Rodrigo Ricaldez Martinez
 
 Full Stack Web3 Developer in Santa Cruz de la Sierra, Bolivia. I build products on Solana and Stellar, from the interface to the contract.
 
