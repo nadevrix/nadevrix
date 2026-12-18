@@ -1,58 +1,29 @@
 # Rodrigo Ricaldez Martínez
 
-Full-stack Web3 developer based in Santa Cruz de la Sierra, Bolivia.
+Full Stack Web3 Developer in Santa Cruz de la Sierra, Bolivia. I build products on Solana and Stellar, from the interface to the contract.
 
-I build end-to-end products across smart contracts, backend systems, databases,
-web interfaces, and deployment infrastructure. My current focus is verifiable AI
-infrastructure and applications built on Stellar/Soroban.
+Looking for a team with a lot left to build.
 
-[Portfolio](https://nadevrix.dpdns.org) ·
-[LinkedIn](https://www.linkedin.com/in/nadevrix/) ·
-[X](https://x.com/nadevrix) ·
-[Telegram](https://t.me/nadevrix) ·
-[DoraHacks](https://dorahacks.io/hacker/nadevrix)
+## Public results, 2026
 
-## Independent work
+Each result has two links: the page that lists my name on the team, and the official result.
 
-### [Orquevrix](https://github.com/nadevrix/Orquevrix)
+| I took part in | With | Result | My name on the team | Official result |
+| --- | --- | --- | --- | --- |
+| Stellar Community Fund #45 | Pollar | 1 of 8 projects awarded among the 44 in the Open Track | [Submission](https://communityfund.stellar.org/submissions/recckTHeXmCZhugyM) | [Round recap](https://medium.com/stellar-community/scf-45-round-recap-1ecf281821ab) |
+| The Bridge Accelerator (Dev3pack × Solana) | Pollar | 1 of 13 startups selected | [Team](https://dorahacks.io/buidl/46221/team) · [Demo Day, 1:46:06](https://youtu.be/NgdN5shh5OE?t=6366) | [Announcement](https://x.com/dev3pack/status/2077755247263670676) |
+| Dev3pack Global Hackathon | Hivework | #38 of 380+ projects from 89 countries, 2nd in Bolivia | [Team](https://colosseum.com/arena/projects/hivework) | [Leaderboard, page 4](https://hack.dev3pack.xyz/leaderboard) |
 
-A marketplace and visual orchestrator for verifiable AI work on Stellar. Its
-on-chain layer includes four Soroban contracts for licensing, workflows,
-metering, and settlement, backed by 95 contract tests.
+## Community
 
-`Rust` `Soroban` `Stellar` `TypeScript` `PostgreSQL`
+I was one of the hosts of two Web3 events in Santa Cruz in 2026: [Stellar Meet Up SCZ](https://luma.com/rnfuh5g6) (112 attendees) and [Aleph Hackathon Santa Cruz #3](https://luma.com/3nab3drv) (107 attendees).
 
-### [VAIM-1](https://github.com/nadevrix/vaim-1)
+## I work with
 
-An open specification for verifiable LLM inference metering, integer-only USDC
-charges, and signed usage receipts with an optional Stellar MPP settlement
-profile.
-
-`Open specification` `JSON Schema` `USDC` `Stellar MPP`
-
-## Selected team contributions
-
-These projects were built with teams. The links below point directly to my
-public contribution history.
-
-| Project | My contribution | Evidence |
-| --- | --- | --- |
-| [MentorIA](https://github.com/nadevrix/MentorIA) | Agent architecture, PostgreSQL integration, deployment, product calculations, and integration of the team's branches | [Commits](https://github.com/nadevrix/MentorIA/commits?author=nadevrix) |
-| [Orchaix](https://github.com/nadevrix/orchaix) | A2A agent orchestration, RAG, interface work, API hardening, and deployment | [Commits](https://github.com/nadevrix/orchaix/commits?author=nadevrix) |
-| [Pollar](https://www.pollar.xyz/) | Core team member building payment and wallet orchestration infrastructure for LATAM apps on Stellar and Solana. Pollar advanced among 13 startups worldwide in The Bridge Accelerator | [Organization repository](https://github.com/pollar-xyz/pollar) |
-| [Hivework](https://github.com/aleregex/hivework) | Cofounder and full-stack engineer. Built a Solana protocol for conversion-based marketing attribution with human and AI contributors; placed second in Bolivia at the Dev3pack Global Hackathon | [Live demo](https://hivework-two.vercel.app/) · [Repository](https://github.com/aleregex/hivework) |
-| [Prestache](https://github.com/Prestacho/Prestacho) | Next.js/Web3 MVP foundation and hackathon release | [Commits](https://github.com/Prestacho/Prestacho/commits?author=nadevrix) |
-
-## Working stack
-
-- **Smart contracts and Web3:** Rust, Soroban, Stellar, Solidity, Solana
-- **Applications:** TypeScript, Next.js, React, Go, Python
-- **Backend and data:** PostgreSQL, REST APIs, SSE, authentication, indexing
-- **Infrastructure:** Linux, Docker, Vercel, Render, Cloudflare Tunnels
+TypeScript · React · Next.js · React Native · Rust · Solana (Anchor) · Stellar (Soroban) · Node.js · PostgreSQL
 
 ## Contact
 
-Open to collaborating on Web3 infrastructure, AI systems, and full-stack
-products. The fastest ways to reach me are
-[LinkedIn](https://www.linkedin.com/in/nadevrix/) and
-[Telegram](https://t.me/nadevrix).
+[LinkedIn](https://www.linkedin.com/in/nadevrix/) · [X](https://x.com/nadevrix) · [Telegram](https://t.me/nadevrix)
+
+If there's a hackathon nearby, I'm probably already in.
