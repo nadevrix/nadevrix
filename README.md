@@ -22,6 +22,10 @@ Listed as a host on the Luma pages of two Web3 events in Santa Cruz in 2026: [St
 
 TypeScript · React · Next.js · React Native · Rust · Solana (Anchor) · Stellar (Soroban) · Node.js · PostgreSQL
 
+## Languages
+
+Spanish (native). English: I read and write it for work; my spoken English is basic.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/nadevrix/) · [X](https://x.com/nadevrix) · [Telegram](https://t.me/nadevrix)
