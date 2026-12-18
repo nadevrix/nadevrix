@@ -16,7 +16,7 @@ Each result has two links: the page that lists my name on the team, and the offi
 
 ## Community
 
-I was one of the hosts of two Web3 events in Santa Cruz in 2026: [Stellar Meet Up SCZ](https://luma.com/rnfuh5g6) (112 attendees) and [Aleph Hackathon Santa Cruz #3](https://luma.com/3nab3drv) (107 attendees).
+Listed as a host on the Luma pages of two Web3 events in Santa Cruz in 2026: [Stellar Meet Up SCZ](https://luma.com/rnfuh5g6) (112 attendees) and [Aleph Hackathon Santa Cruz #3](https://luma.com/3nab3drv) (107 attendees).
 
 ## I work with
 
