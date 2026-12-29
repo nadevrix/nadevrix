@@ -28,6 +28,6 @@ Spanish (native). English: I read and write it for work; my spoken English is ba
 
 ## Contact
 
-[Portfolio](https://nadevrix.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nadevrix/) · [X](https://x.com/nadevrix) · [Telegram](https://t.me/nadevrix)
+[Portfolio](https://nadevrix.pages.dev) · [LinkedIn](https://www.linkedin.com/in/nadevrix/) · [X](https://x.com/nadevrix) · [Telegram](https://t.me/nadevrix)
 
 If there's a hackathon nearby, I'm probably already in.
